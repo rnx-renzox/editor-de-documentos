@@ -1,0 +1,6 @@
+@echo off
+title Lanzador ICOCert 360
+echo Iniciando Sistema de Auditoria Inteligente...
+echo Cargando modulos de IA y Seguridad...
+python interfaz_grafica.py
+pause
